@@ -1,0 +1,16 @@
+h1 {
+  font-family: "Jersey 10 Charted", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: blue;
+  color:rgba(214, 214, 251, 0.922);
+  display:inline-block;
+}
+
+div {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
